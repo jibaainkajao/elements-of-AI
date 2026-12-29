@@ -19,6 +19,10 @@ Key problems this project aims to address:
 
 My motivation for this project is to combine an interest in wildlife with practical AI tools, turning complex deep learning models into an easy-to-use script.
 
+## **Running Code**
+Run the script via the terminal:
+python classify_animal.py
+
 ## How is it used?
 
 The solution is designed to be lightweight and easy to run directly from the command line. It can be used by students, educators, hobbyists, or anyone curious about identifying an animal in a photo.
@@ -27,8 +31,3 @@ The solution is designed to be lightweight and easy to run directly from the com
 Install the required Python libraries using pip:
 ```bash
 pip install "transformers[torch]" pillow
-
-### Running Code
-Install the required Python libraries using pip:
-```bash
-script: python classify_animal.py
