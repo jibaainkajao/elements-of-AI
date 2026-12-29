@@ -29,5 +29,6 @@ Install the required Python libraries using pip:
 pip install "transformers[torch]" pillow
 
 ### Running Code
-'''bash
+Install the required Python libraries using pip:
+```bash
 script: python classify_animal.py
